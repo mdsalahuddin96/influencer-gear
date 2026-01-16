@@ -69,6 +69,7 @@
 .banner{
     display: flex;
     gap:133px;
+    align-items: center;
 }
 .banner-content{
     max-width: 582px;
